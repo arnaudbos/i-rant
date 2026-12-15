@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>pbt on Arnaud Bos</title>
+    <link>https://i-rant.arnaudbos.com/categories/pbt/</link>
+    <description>Recent content in pbt on Arnaud Bos</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:13 +0200</lastBuildDate>
+    
+	<atom:link href="https://i-rant.arnaudbos.com/categories/pbt/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Property-Based Testing — A good resource</title>
+      <link>https://i-rant.arnaudbos.com/choosing-properties-pbt/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:13 +0200</pubDate>
+      
+      <guid>https://i-rant.arnaudbos.com/choosing-properties-pbt/</guid>
+      <description>Given all the AI-slop one can see nowadays (including the one I&amp;rsquo;m producing), I&amp;rsquo;ve been giving a few brain cycles to property-based testing (PBT) again lately, if only to reassure myself that there are still good things remaining to be done.
+On my latest work project, I&amp;rsquo;ve been using Kotest again, and on a recent side project I&amp;rsquo;ve been taking a look at fast-check. Luckily, after following a few links, I stumbled upon a great write-up that, although not new, I had never come across:</description>
+    </item>
+    
+  </channel>
+</rss>

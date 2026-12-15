@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="map[]" />
+        
+    <meta property="og:title" content="Property-Based Testing — A good resource" />
+    <meta property="og:description" content="A good resource on getting started with Property-Based Testing" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://i-rant.arnaudbos.com/choosing-properties-pbt/" />
+    
+
+    <meta name="description" content="My corner of teh interweb.">
+    <link rel="shortcut icon" type="image/x-icon" href="https://i-rant.arnaudbos.com/img/favicon.ico">
+    <title>Property-Based Testing — A good resource</title>
+    <meta name="generator" content="Hugo 0.70.0" />
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,400,200bold,400old" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans|Raleway|Fira+Code|Caladea&display=swap">
+    <link rel="stylesheet" type="text/css" href="https://i-rant.arnaudbos.com/css/main.css" />
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.7.0/styles/darcula.min.css">
+    
+    <!--[if lt IE 9]>
+			<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+			<script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+		<![endif]-->
+
+    
+  </head>
+
+  <body>
+    <div id="wrap">
+
+      
+      <nav class="navbar navbar-default">
+  <div class="container">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="https://www.arnaudbos.com/"><i class="fa fa-home"></i></a>
+    </div>
+    <div id="navbar">
+      <ul class="nav navbar-nav navbar-right">
+      
+        
+        <li><a href="https://i-rant.arnaudbos.com/">BLOG</a></li>
+        
+        <li><a href="https://side-effects.arnaudbos.com/">PROJECTS</a></li>
+        
+        <li><a href="https://talks.arnaudbos.com/">TALKS</a></li>
+        
+        <li><a href="https://level-up.arnaudbos.com/">LEVEL-UP</a></li>
+        
+        <li><a href="https://vitae.arnaudbos.com/">RESUME</a></li>
+        
+      
+      </ul>
+    </div>
+  </div>
+</nav>
+
+      <div class="container">
+        <div class="blog-post">
+          <h3>
+            <a href="/choosing-properties-pbt/">Property-Based Testing — A good resource</a>
+          </h3>
+        </div>
+        <div class="blog-title">
+          <h4>
+          December 16, 2026
+          &nbsp;&nbsp;
+          —
+          &nbsp;&nbsp;
+          2 minutes read
+          </h4>
+        </div>
+        <div>
+          <h4>
+            
+            <span class="label label-success tag">pbt</span>
+            
+            <span class="label label-success tag">tests</span>
+            
+          </h4>
+        </div>
+        <div class="panel panel-default">
+          <div class="panel-body">
+            <div class="blogpost">
+              <p>Given all the AI-slop one can see nowadays (including the one I&rsquo;m producing), I&rsquo;ve been giving
+a few brain cycles to property-based testing (PBT) again lately, if only to reassure myself that
+there are still good things remaining to be done.</p>
+<p>On my latest work project, I&rsquo;ve been using <a href="https://kotest.io/docs/proptest/property-based-testing.html">Kotest</a> again,
+and on a recent side project I&rsquo;ve been taking a look at <a href="https://fast-check.dev/">fast-check</a>. Luckily,
+after following a few links, I stumbled upon a great write-up that, although not new, I had never come across:</p>
+<blockquote>
+<p><a href="https://fsharpforfunandprofit.com/posts/property-based-testing-2/">Choosing properties for property-based testing</a><br>
+(Or, I want to use PBT, but I can never think of any properties to use)</p>
+</blockquote>
+<p>On top of pointing to a <a href="https://web.archive.org/web/20231001111203/https://citeseerx.ist.psu.edu/viewdoc/download?rep=rep1&amp;type=pdf&amp;doi=10.1.1.216.282">surprisingly difficult to find</a>
+Microsoft paper on testing patterns and anti-patterns (to re-read later), it gives very good advices on how
+to identify properties to test with PBT, which helps getting started.</p>
+<p>Personal favorites include:</p>
+<ul>
+<li>“There and back again”</li>
+<li>“The more things change, the more they stay the same”</li>
+<li>“Solve a smaller problem first”</li>
+</ul>
+<p>I&rsquo;m having a bit more difficulty with “Different paths, same destination”. If seeing commutativity on a diagram is easy, I&rsquo;m having more trouble identifying it in code.<br>
+And I didn&rsquo;t have the occasion to use (or the insight to identify a case of) “Hard to prove, easy to verify”.</p>
+<p>“The test oracle” is hardly to be put inside the category of PBT to me, but I&rsquo;ve used it in practice on my latest project (with the help of Claude AI), very useful.</p>
+<p>Last, the section on &ldquo;model-based&rdquo; testing gave me TLA+ and refinement specifications vibes.</p>
+<p>What&rsquo;s more is that the article is part of a series from which the first chapters explain the basics very well,
+especially the generators and &ldquo;shrinkers&rdquo;, and the remaining posts give examples with code of some properties
+mentionned above.</p>
+<p>In conclusion: a very good resource (just like the rest of the website from what I&rsquo;ve seen).</p>
+
+              <hr>
+              <p>This blog uses <a target="_blank" href="https://web.hypothes.is/">Hypothesis</a> for public and private (group) comments.</p>
+              <p>You can <em>annotate</em> or <em>highlight</em> words or paragraphs directly by selecting the text!</p>
+              <p>If you want to leave a general comment or read what others have to say, please use the collapsible panel on the right of this page.</p>
+              <div class="related-posts">
+                <h5>Related Posts</h5>
+                
+              </div>
+            </div>
+          </div>
+          <hr>
+        <!-- Hypothes.is -->
+<script type="application/json" class="js-hypothesis-config">
+    {"showHighlights": false}
+</script>
+<script src="https://hypothes.is/embed.js" async></script>
+        </div>
+      </div>
+    </div>
+
+    
+    <footer>
+  <div id="footer">
+    <div class="container">
+      <p class="text-muted">&copy; All rights reserved. Powered by <a href="https://gohugo.io/">Hugo</a> and
+      <a href="http://www.github.com/arnaudbos/hugo-sustain/">sustain</a> with ♥</p>
+    </div>
+  </div>
+</footer>
+<div class="footer"></div>
+
+<div class="scroll-to-top">
+  <a href="#">Scroll<br>to Top</a>
+</div>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+<script src="https://i-rant.arnaudbos.com/js/docs.min.js"></script>
+<script src="https://i-rant.arnaudbos.com/js/main.js"></script>
+
+<script src="https://i-rant.arnaudbos.com/js/ie10-viewport-bug-workaround.js"></script>
+
+<!-- EmojiOne -->
+<script src="https://cdn.jsdelivr.net/emojione/2.2.7/lib/js/emojione.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/emojione/2.2.7/assets/css/emojione.min.css"/>
+
+<script>
+(function (){
+  var emojis = document.getElementsByClassName('emoji');
+  for(var i=0; i<emojis.length; i++){
+	  var content = emojis[i].textContent;
+    emojis[i].innerHTML = emojione.shortnameToImage(content);
+  }
+})();
+</script>
+
+<!-- Syntax highlighting -->
+<script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.7.0/highlight.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.7.0/languages/clojure.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>
