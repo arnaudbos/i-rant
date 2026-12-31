@@ -6,10 +6,28 @@
     <description>Recent content in Categories on Arnaud Bos</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:13 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:17 +0200</lastBuildDate>
     
 	<atom:link href="https://i-rant.arnaudbos.com/categories/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>jug</title>
+      <link>https://i-rant.arnaudbos.com/categories/jug/</link>
+      <pubDate>Wed, 30 Dec 2026 03:21:17 +0200</pubDate>
+      
+      <guid>https://i-rant.arnaudbos.com/categories/jug/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>meetup</title>
+      <link>https://i-rant.arnaudbos.com/categories/meetup/</link>
+      <pubDate>Wed, 30 Dec 2026 03:21:17 +0200</pubDate>
+      
+      <guid>https://i-rant.arnaudbos.com/categories/meetup/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>pbt</title>
@@ -26,15 +44,6 @@
       <pubDate>Mon, 13 Jan 2025 00:00:00 +0200</pubDate>
       
       <guid>https://i-rant.arnaudbos.com/categories/java/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>jug</title>
-      <link>https://i-rant.arnaudbos.com/categories/jug/</link>
-      <pubDate>Thu, 07 Feb 2019 02:59:53 +0100</pubDate>
-      
-      <guid>https://i-rant.arnaudbos.com/categories/jug/</guid>
       <description></description>
     </item>
     

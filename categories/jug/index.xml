@@ -6,10 +6,21 @@
     <description>Recent content in jug on Arnaud Bos</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 07 Feb 2019 02:59:53 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:17 +0200</lastBuildDate>
     
 	<atom:link href="https://i-rant.arnaudbos.com/categories/jug/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>8 ans de Toulouse JUG</title>
+      <link>https://i-rant.arnaudbos.com/8-ans-de-toulouse-jug/</link>
+      <pubDate>Wed, 30 Dec 2026 03:21:17 +0200</pubDate>
+      
+      <guid>https://i-rant.arnaudbos.com/8-ans-de-toulouse-jug/</guid>
+      <description>Ça fait un moment que je n&amp;rsquo;ai rien écrit sur ce blog ni sur celui de ma boîte. J&amp;rsquo;ai été pris par des trucs perso depuis 2024 et des machins pros en 2026. Mais on s&amp;rsquo;en fiche.
+Cet article est une sorte de rétrospective sur l&amp;rsquo;organisation du JUG depuis 2018 et en particulier sur les déboires du meetup en 2026.
+TL;DR : le JUG a été moribond en 2026 à cause d&amp;rsquo;une baisse d&amp;rsquo;investissement côté organisateur et nous avons besoin de soutien pour revenir à la fréquence cible d&amp;rsquo;un événement par mois en 2027.</description>
+    </item>
     
     <item>
       <title>Setup audio recording on OSX</title>

@@ -3,13 +3,43 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://i-rant.arnaudbos.com/8-ans-de-toulouse-jug/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://i-rant.arnaudbos.com/</loc>
-    <lastmod>2026-12-16T00:00:13+02:00</lastmod>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
   </url>
   
   <url>
     <loc>https://i-rant.arnaudbos.com/categories/</loc>
-    <lastmod>2026-12-16T00:00:13+02:00</lastmod>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://i-rant.arnaudbos.com/tags/jug/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://i-rant.arnaudbos.com/categories/jug/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://i-rant.arnaudbos.com/tags/meetup/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://i-rant.arnaudbos.com/categories/meetup/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://i-rant.arnaudbos.com/tags/</loc>
+    <lastmod>2026-12-30T03:21:17+02:00</lastmod>
   </url>
   
   <url>
@@ -24,11 +54,6 @@
   
   <url>
     <loc>https://i-rant.arnaudbos.com/choosing-properties-pbt/</loc>
-    <lastmod>2026-12-16T00:00:13+02:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://i-rant.arnaudbos.com/tags/</loc>
     <lastmod>2026-12-16T00:00:13+02:00</lastmod>
   </url>
   
@@ -84,16 +109,6 @@
   
   <url>
     <loc>https://i-rant.arnaudbos.com/tags/capture/</loc>
-    <lastmod>2019-02-07T02:59:53+01:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://i-rant.arnaudbos.com/tags/jug/</loc>
-    <lastmod>2019-02-07T02:59:53+01:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://i-rant.arnaudbos.com/categories/jug/</loc>
     <lastmod>2019-02-07T02:59:53+01:00</lastmod>
   </url>
   

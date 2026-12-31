@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>meetup on Arnaud Bos</title>
+    <link>https://i-rant.arnaudbos.com/categories/meetup/</link>
+    <description>Recent content in meetup on Arnaud Bos</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:17 +0200</lastBuildDate>
+    
+	<atom:link href="https://i-rant.arnaudbos.com/categories/meetup/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>8 ans de Toulouse JUG</title>
+      <link>https://i-rant.arnaudbos.com/8-ans-de-toulouse-jug/</link>
+      <pubDate>Wed, 30 Dec 2026 03:21:17 +0200</pubDate>
+      
+      <guid>https://i-rant.arnaudbos.com/8-ans-de-toulouse-jug/</guid>
+      <description>Ça fait un moment que je n&amp;rsquo;ai rien écrit sur ce blog ni sur celui de ma boîte. J&amp;rsquo;ai été pris par des trucs perso depuis 2024 et des machins pros en 2026. Mais on s&amp;rsquo;en fiche.
+Cet article est une sorte de rétrospective sur l&amp;rsquo;organisation du JUG depuis 2018 et en particulier sur les déboires du meetup en 2026.
+TL;DR : le JUG a été moribond en 2026 à cause d&amp;rsquo;une baisse d&amp;rsquo;investissement côté organisateur et nous avons besoin de soutien pour revenir à la fréquence cible d&amp;rsquo;un événement par mois en 2027.</description>
+    </item>
+    
+  </channel>
+</rss>
