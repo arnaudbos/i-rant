@@ -308,41 +308,5 @@ Most of the information on this page come from this guy, so thank you.</descript
       <description>Nabaztag/tags     Updated: June 15th, 2016 Created: June 5th, 2016 Object: Kick-off of &amp;ldquo;Mr. P&amp;rdquo; project for Nabaztag/tag rabbit resurection with a Raspberry Pi. Naming  Nabaztag means &amp;ldquo;rabbit&amp;rdquo; ; There&amp;rsquo;s a rabbit whose name is &amp;ldquo;Mr. Rabbit&amp;rdquo; in Fantastic Mr. Fox film, which I love ; There&amp;rsquo;s also a &amp;ldquo;Mr. Rabbit&amp;rdquo; in the Utopia TV series, which I&amp;rsquo;m an absolute fan of ; I&amp;rsquo;ll use a Raspberry Pi.</description>
     </item>
     
-    <item>
-      <title></title>
-      <link>https://i-rant.arnaudbos.com/drafts/architecture-decision-records/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://i-rant.arnaudbos.com/drafts/architecture-decision-records/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://i-rant.arnaudbos.com/drafts/automated-diagrams-in-documentation-with-boot/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://i-rant.arnaudbos.com/drafts/automated-diagrams-in-documentation-with-boot/</guid>
-      <description>https://github.com/boot-clj/boot https://github.com/ztellman/rhizome https://github.com/drcode/vijual https://github.com/daveray/dorothy https://github.com/Macroz/tangle http://www.graphviz.org/content/dot-language</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://i-rant.arnaudbos.com/drafts/monkeytechday-flink-kstreams/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://i-rant.arnaudbos.com/drafts/monkeytechday-flink-kstreams/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://i-rant.arnaudbos.com/drafts/pseudo-uris-and-custom-url-scheme/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://i-rant.arnaudbos.com/drafts/pseudo-uris-and-custom-url-scheme/</guid>
-      <description>http://philcalcado.com/2017/03/22/pattern_using_seudo-uris_with_microservices.html https://www.confluent.io/blog/publishing-apache-kafka-new-york-times/</description>
-    </item>
-    
   </channel>
 </rss>
